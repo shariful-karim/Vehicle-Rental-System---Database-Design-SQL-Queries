@@ -124,10 +124,6 @@ HAVING COUNT(b.booking_id) > 2;
 
 ## How to Use
 1. Set up the database using the provided CREATE TABLE scripts (from previous interactions).
-2. Run the queries in a SQL client (e.g., MySQL Workbench).
+2. Run the queries in a SQL client (e.g., PostgreSQL Workbench).
 3. Verify outputs match the expected results.
 
-## Notes
-- Assumes standard SQL syntax (compatible with MySQL/PostgreSQL).
-- Dates are in 'YYYY-MM-DD' format.
-- For any modifications, ensure foreign key constraints are respected.
